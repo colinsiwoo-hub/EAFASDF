@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Modern Creative</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a href="#home" class="logo">Do <span>it!</span></a>
+        <button class="menu-btn" type="button" aria-label="메뉴 열기" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="nav" id="navMenu">
+          <a href="#home">Home</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home">
+        <div class="container hero-inner">
+          <p class="eyebrow">Creative Developer Portfolio</p>
+          <h1>
+            감각적인 경험을 만드는<br />
+            유시우
+          </h1>
+          <p class="hero-text">
+            디자인과 개발 사이의 균형을 맞추며, 빠르고 직관적인 웹 인터페이스를 만듭니다.
+          </p>
+          <a href="#projects" class="btn-primary">프로젝트 보기</a>
+        </div>
+      </section>
+
+      <section class="projects" id="projects">
+        <div class="container">
+          <h2>Selected Projects</h2>
+          <div class="project-grid">
+            <article class="card">
+              <div class="thumb thumb-1"></div>
+              <h3>Urban Coffee Web</h3>
+              <p>브랜드 스토리를 강조한 반응형 랜딩 페이지 제작.</p>
+            </article>
+            <article class="card">
+              <div class="thumb thumb-2"></div>
+              <h3>Fit Tracker App</h3>
+              <p>운동 기록 대시보드 UI와 컴포넌트 시스템 구축.</p>
+            </article>
+            <article class="card">
+              <div class="thumb thumb-3"></div>
+              <h3>Travel Journal</h3>
+              <p>사진 중심의 여행 기록 플랫폼 프론트엔드 개발.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="container contact-inner">
+          <h2>Contact Me</h2>
+          <form class="contact-form" id="contactForm" novalidate>
+            <label for="name">이름</label>
+            <input id="name" name="name" type="text" placeholder="유시우" required />
+
+            <label for="email">이메일</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+
+            <label for="message">메시지</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              placeholder="문의 내용을 입력해 주세요."
+              required
+            ></textarea>
+
+            <button type="submit" class="btn-primary">보내기</button>
+            <p class="form-message" id="formMessage" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
